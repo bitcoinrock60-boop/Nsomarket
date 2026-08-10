@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: devtools-market-cloud
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/backend/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production

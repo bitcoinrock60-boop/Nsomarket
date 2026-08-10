@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSO Group | Cyber Intelligence Technologies & Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <div class="brand">
+                <div class="logo-group">
+                    <span class="nso-logo-box">NSO</span>
+                    <span class="brand-text">GROUP</span>
+                </div>
+                <span class="brand-tagline">Cyber Intelligence Technologies</span>
+            </div>
+            <nav class="top-nav">
+                <button id="nav-home" class="nav-button active">Home</button>
+                <button id="nav-catalog" class="nav-button">Technologies</button>
+                <button id="nav-contact" class="nav-button">Contact Us</button>
+                <button id="nav-login" class="nav-button btn-outline">Portal Login</button>
+                <button id="nav-register" class="nav-button btn-filled">Client Access</button>
+            </nav>
+        </header>
+
+        <main class="content-area">
+            <!-- Hero / Home Section -->
+            <section id="home-section" class="home-section">
+                <div class="hero-card">
+                    <div class="hero-badge">OFFICIAL NSO GROUP PORTAL</div>
+                    <h1 class="hero-title">Helping Authorized Entities Prevent Crime & Terrorism</h1>
+                    <p class="hero-desc">NSO Group creates technology that helps government intelligence and law enforcement agencies prevent and investigate terrorism and severe threats to global security.</p>
+                    <div class="hero-ctas">
+                        <button id="hero-explore-btn" class="primary-button inline-btn">Explore Technologies</button>
+                        <button id="hero-contact-btn" class="secondary-button inline-btn">Contact NSO Group</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Authentication Section -->
+            <section id="auth-section" class="auth-section hidden">
+                <div class="auth-card">
+                    <h1 id="auth-title">NSO Authorized Portal Access</h1>
+                    <p id="auth-subtitle">Log in with your official accredited credentials to access technology suites.</p>
+                    <div class="auth-tabs">
+                        <button id="login-tab" class="tab-button active">Login</button>
+                        <button id="signup-tab" class="tab-button">Register Account</button>
+                    </div>
+                    <form id="login-form" class="auth-form">
+                        <label>Username or Official Email</label>
+                        <input id="login-identifier" type="text" placeholder="e.g. officer@agency.gov" required>
+                        <label>Security Password</label>
+                        <input id="login-password" type="password" placeholder="••••••••" required>
+                        <button type="submit" class="primary-button">AUTHENTICATE ACCESS</button>
+                    </form>
+                    <form id="signup-form" class="auth-form hidden">
+                        <label>Username</label>
+                        <input id="signup-username" type="text" placeholder="Username" required>
+                        <label>Official Email</label>
+                        <input id="signup-email" type="email" placeholder="official@agency.gov" required>
+                        <label>Password</label>
+                        <input id="signup-password" type="password" placeholder="••••••••" required>
+                        <label>Confirm Password</label>
+                        <input id="signup-confirm" type="password" placeholder="••••••••" required>
+                        <button type="submit" class="primary-button">CREATE ACCREDITED ACCOUNT</button>
+                    </form>
+                    <div id="auth-message" class="message-box hidden"></div>
+                </div>
+            </section>
+
+            <!-- Technologies / Catalog Section -->
+            <section id="catalog-section" class="catalog-section hidden">
+                <div class="catalog-header">
+                    <div>
+                        <h2>Cyber Intelligence Suites</h2>
+                        <p>High-grade surveillance, threat analysis, and telecommunications monitoring platforms.</p>
+                    </div>
+                    <button id="logout-button" class="secondary-button">Sign Out</button>
+                </div>
+                <div id="catalog-message" class="message-box hidden"></div>
+                <div class="product-row" id="product-list"></div>
+            </section>
+
+            <!-- NSO Group Contact Us Section (Reference: nsogroup.com/contact-us) -->
+            <section id="contact-section" class="contact-section hidden">
+                <div class="contact-card">
+                    <div class="contact-header">
+                        <h2>Contact NSO Group</h2>
+                        <p>For inquiries regarding NSO Group's cyber intelligence solutions, compliance inquiries, or press contact, please complete the secure form below.</p>
+                    </div>
+
+                    <div class="contact-grid">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div>
+                                    <label>Full Name *</label>
+                                    <input type="text" id="contact-name" placeholder="John Doe" required>
+                                </div>
+                                <div>
+                                    <label>Organization / Agency *</label>
+                                    <input type="text" id="contact-org" placeholder="Government / Law Enforcement" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div>
+                                    <label>Official Email Address *</label>
+                                    <input type="email" id="contact-email" placeholder="contact@agency.gov" required>
+                                </div>
+                                <div>
+                                    <label>Subject / Nature of Inquiry *</label>
+                                    <select id="contact-subject">
+                                        <option value="sales">Product & Technology Suite Inquiries</option>
+                                        <option value="compliance">Human Rights & Compliance Review</option>
+                                        <option value="press">Media & Press Communications</option>
+                                        <option value="general">General Support & Information</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label>Message / Inquiries Details *</label>
+                                <textarea id="contact-message" rows="5" placeholder="Provide details regarding your official inquiry..." required></textarea>
+                            </div>
+                            <button type="submit" class="primary-button">SUBMIT OFFICIAL INQUIRY</button>
+                        </form>
+
+                        <div class="contact-info-panel">
+                            <h3>Official Headquarters & Governance</h3>
+                            <div class="info-block">
+                                <strong>Global Headquarters:</strong>
+                                <p>NSO Group Technologies<br>Herzliya Development Center<br>Israel</p>
+                            </div>
+                            <div class="info-block">
+                                <strong>Compliance & Ethics:</strong>
+                                <p>NSO operates in strict compliance with export control laws and human rights compliance frameworks.</p>
+                            </div>
+                            <div class="info-block">
+                                <strong>Direct Email Support:</strong>
+                                <p>info@nsogroup.com<br>compliance@nsogroup.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="contact-response" class="message-box hidden"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal Overlay -->
+    <div id="modal-overlay" class="modal-overlay hidden">
+        <div class="modal-card">
+            <button id="modal-close" class="modal-close">&times;</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
